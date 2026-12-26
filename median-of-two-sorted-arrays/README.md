@@ -36,9 +36,9 @@
 
 ### 📊 Submission Statistics
 - **Language:** `cpp`
-- **Runtime:** `0 ms` (Beats **100%**)
-- **Memory:** `94.98 MB` (Beats **100%**)
-- **Submission Date:** Sat, 26 Dec 2026 06:36:27 GMT
+- **Runtime:** `0 ms`
+- **Memory:** `N/A`
+- **Submission Date:** Sat, 26 Dec 2026 06:35:28 GMT
 
 ---
 
